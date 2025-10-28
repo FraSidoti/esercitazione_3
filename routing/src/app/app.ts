@@ -2,12 +2,12 @@ import { Component } from '@angular/core';
 import { Pagina1 } from './pagina1/pagina1';
 import { Pagina2 } from './pagina2/pagina2';
 import { Pagina3 } from './pagina3/pagina3';
-import { Studente } from './studente/studente';
+
 
 import { RouterLink, RouterOutlet } from '@angular/router';
 @Component({
 selector: 'app-root',
-imports: [Pagina1,Pagina2,Pagina3,Studente,RouterOutlet,RouterLink],
+imports: [Pagina1,Pagina2,Pagina3,RouterOutlet,RouterLink],
 templateUrl: './app.html',
 styleUrl: './app.css'
 })
